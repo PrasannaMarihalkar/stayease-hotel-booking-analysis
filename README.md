@@ -35,6 +35,20 @@
 
 <br>
 
+## 🖼️ The Charts That Prove It
+
+<div align="center">
+<img src="figures/v2_cancellation_by_leadtime.png" width="48%" />
+<img src="figures/v6_deposit_cancellation.png" width="48%" />
+<br>
+<img src="figures/v5_channel_cancellation.png" width="48%" />
+<img src="figures/v14_revenue_at_risk.png" width="48%" />
+</div>
+
+<sub>All 12 charts — each with objective, interpretation, and business significance — are in the [Visualization Portfolio](report/StayEase_Visualization_Portfolio.pdf).</sub>
+
+<br>
+
 ## 🛠️ How I Got There
 
 ```
