@@ -18,7 +18,7 @@
 
 ## 💡 The Story in One Line
 
-> StayEase doesn't have a demand problem — bookings are healthy. It has a **retention problem**: 28.5% of bookings cancel, costing an estimated **$11.8M** in unrealised revenue — and the data pinpoints exactly why.
+> StayEase doesn't have a demand problem — bookings are healthy. It has a **retention problem**: 28.5% of bookings cancel, costing an estimated **€11.8M** in unrealised revenue (ADR in EUR from the Hotel Booking Demand dataset, Antonio et al., 2019, CC BY 4.0) — and the data pinpoints exactly why.
 
 <br>
 
@@ -29,7 +29,7 @@
 | 🕐 | **Lead time is the #1 cancellation driver** | 9% cancel rate (0–7 days out) → **49%** (365+ days out) |
 | 🚩 | **A deposit policy that's backfiring** | "Non-Refundable" bookings cancel at **97%** — the opposite of what the policy should do |
 | 🏢 | **Channel quality varies wildly** | Travel Agents: **32%** cancellation · Corporate: **13%** |
-| 💰 | **Revenue exposure is material** | **$11.8M** of **$34.8M** potential revenue sits in cancelled bookings |
+| 💰 | **Revenue exposure is material** | **€11.8M** of **€34.8M** potential revenue sits in cancelled bookings |
 | 🔁 | **Loyalty pays off — literally** | Repeat guests cancel **3–4× less**, yet are just **3.8%** of all bookings |
 | 🎯 | **Engagement predicts commitment** | Cancel rate drops from **35% → 5%** as special requests go from 0 → 5 |
 
